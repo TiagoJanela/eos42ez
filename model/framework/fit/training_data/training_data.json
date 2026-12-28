@@ -31,7 +31,8 @@
       "data_license_source": "https://github.com/felixjwong/antibioticsai/blob/83403d483def9aa6a90df850b3d0454b3030cf47/LICENSE",
       "data_license_basis": "repo-license",
       "confidence": "high",
-      "evidence": "December 2026 review of the released checkpoints: 20 networks per cell line"
+      "evidence": "December 2026 review of the released checkpoints: 20 networks per cell line",
+      "note": "The model also takes 200 RDKit descriptors as input, scaled with distributions fitted on 100,000 unreleased Novartis compounds (descriptastorus, see eos7w6n)."
     },
     {
       "name": "cytotoxicity_hskmc",

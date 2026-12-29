@@ -31,8 +31,8 @@
       "data_license_source": "https://github.com/felixjwong/antibioticsai/blob/83403d483def9aa6a90df850b3d0454b3030cf47/LICENSE",
       "data_license_basis": "repo-license",
       "confidence": "high",
-      "evidence": "December 2026 review of the released checkpoints: 20 networks per cell line",
-      "note": "The model also takes 200 RDKit descriptors as input, scaled with distributions fitted on 100,000 unreleased Novartis compounds (descriptastorus, see eos7w6n)."
+      "evidence": "The README of the checkpoints lists the data and the seed of each of the 20 networks: https://github.com/ersilia-os/eos42ez/blob/main/model/checkpoints/README.md",
+      "note": "The model also takes 200 RDKit descriptors as input, scaled with distributions fitted on 100,000 unreleased Novartis compounds (descriptastorus, see eos7w6n). 45 rows repeat an earlier SMILES; 4 of these molecules have both labels."
     },
     {
       "name": "cytotoxicity_hskmc",
@@ -53,7 +53,8 @@
       "data_license_source": "https://github.com/felixjwong/antibioticsai/blob/83403d483def9aa6a90df850b3d0454b3030cf47/LICENSE",
       "data_license_basis": "repo-license",
       "confidence": "high",
-      "evidence": "December 2026 review of the released checkpoints: 20 networks per cell line"
+      "evidence": "The README of the checkpoints lists the data and the seed of each of the 20 networks: https://github.com/ersilia-os/eos42ez/blob/main/model/checkpoints/README.md",
+      "note": "45 rows repeat an earlier SMILES; 2 of these molecules have both labels."
     },
     {
       "name": "cytotoxicity_imr90",
@@ -74,7 +75,8 @@
       "data_license_source": "https://github.com/felixjwong/antibioticsai/blob/83403d483def9aa6a90df850b3d0454b3030cf47/LICENSE",
       "data_license_basis": "repo-license",
       "confidence": "high",
-      "evidence": "December 2026 review of the released checkpoints: 20 networks per cell line"
+      "evidence": "The README of the checkpoints lists the data and the seed of each of the 20 networks: https://github.com/ersilia-os/eos42ez/blob/main/model/checkpoints/README.md",
+      "note": "45 rows repeat an earlier SMILES; 4 of these molecules have both labels."
     }
   ],
   "migration": {
